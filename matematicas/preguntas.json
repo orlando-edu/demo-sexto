@@ -1,59 +1,59 @@
 [
   {
     "id": 1,
-    "unidad": "Unidad 1: Sistemas de Números",
-    "categoria": "Números Naturales",
+    "unidad": "Unidad 1: Funciones, Límites y Continuidad",
+    "categoria": "Dominio, Imagen y Definición de Función",
     "dificultad": "Fácil",
-    "pregunta": "¿Qué es el conjunto de los números naturales y cuáles son sus propiedades básicas?",
+    "pregunta": "¿Cuál es el dominio natural (máximo subconjunto de números reales) de la función f(x) = 1 / (x - 3)?",
     "opciones": [
-      "Es el conjunto N = {1, 2, 3, 4, ...}, es infinito, ordenado y tiene un primer elemento.",
-      "Es el conjunto de números que incluye negativos, fracciones y decimales.",
-      "Es un conjunto finito que no posee un primer elemento definido.",
-      "Son únicamente los números pares utilizados para el conteo decimal."
+      "Todos los números reales distintos de 3: R \\ {3}",
+      "Todos los números reales mayores que 3: (3, +∞)",
+      "Todos los números reales: R",
+      "Solo los números reales menores que 3: (-∞, 3)"
     ],
     "correcta": 0,
-    "respuesta_resumida": "Es el conjunto de los números que usamos para contar: N = {1, 2, 3, 4, ...}.",
+    "respuesta_resumida": "La división por cero no está definida en R, por lo que debe excluirse el valor de x que anula el denominador: x - 3 = 0 ⇔ x = 3.",
     "respuesta_ampliada": {
-      "teoria": "Se utiliza para contar elements. Decimos que es 'discreto' porque entre dos números naturales consecutivos (como el 4 y el 5) no existe ningún otro número natural.",
-      "ejemplo": "El sucesor de 1.099 es 1.100. El antecesor de 50 es 49. Entre el 7 y el 8 no existe ningún otro número natural."
+      "teoria": "Para funciones racionales de la forma P(x)/Q(x), el dominio natural está formado por todos los x ∈ R tales que Q(x) ≠ 0.",
+      "ejemplo": "En f(x) = 1/(x - 3), x = 3 anula el denominador, por lo que Dom(f) = (-∞, 3) ∪ (3, +∞)."
     }
   },
   {
     "id": 2,
-    "unidad": "Unidad 1: Sistemas de Números",
-    "categoria": "Jerarquía de Operaciones",
-    "dificultad": "Difícil",
-    "pregunta": "¿Cuál es la jerarquía correcta para resolver operaciones combinadas algebraicas?",
+    "unidad": "Unidad 1: Funciones, Límites y Continuidad",
+    "categoria": "Dominio, Imagen y Definición de Función",
+    "dificultad": "Medio",
+    "pregunta": "¿Cuál es el dominio natural de la función logarítmica h(x) = ln(5 - x)?",
     "opciones": [
-      "1º Sumas y restas, 2º Multiplicaciones y divisiones, 3º Potencias y raíces, 4º Paréntesis.",
-      "1º Paréntesis y signos de agrupación, 2º Potencias y raíces, 3º Multiplicaciones y divisiones, 4º Sumas y restas.",
-      "Se resuelve siempre de derecha a izquierda sin importar el tipo de operación.",
-      "1º Potencias, 2º Paréntesis, 3º Sumas, 4º Divisiones y multiplicaciones."
+      "(-∞, 5)",
+      "(-∞, 5]",
+      "(5, +∞)",
+      "R \\ {5}"
     ],
-    "correcta": 1,
-    "respuesta_resumida": "El orden correcto es: 1º Paréntesis; 2º Potencias y raíces; 3º Multiplicaciones y divisiones; 4º Sumas y restas.",
+    "correcta": 0,
+    "respuesta_resumida": "El argumento de un logaritmo real debe ser estrictamente positivo: 5 - x > 0 ⇔ x < 5.",
     "respuesta_ampliada": {
-      "teoria": "Las sumas y las restas que están fuera de los paréntesis separan la expresión en términos independientes. Estos términos se deben resolver por separado antes de realizar las sumas y restas finales de izquierda a derecha.",
-      "ejemplo": "En 12 + 4 * 3^2 - 10 / 2, primero la potencia: 3^2 = 9. Luego multiplicaciones y divisiones: 4 * 9 = 36 y 10 / 2 = 5. Queda: 12 + 36 - 5 = 43."
+      "teoria": "El logaritmo natural ln(u) está definido en R solo para u > 0 (ni cero ni números negativos tienen logaritmo real).",
+      "ejemplo": "Si x = 4, 5 - 4 = 1 > 0 y ln(1) = 0; si x = 5, 5 - 5 = 0 (fuera del dominio)."
     }
   },
-  {
+ {
     "id": 3,
-    "unidad": "Unidad 1: Sistemas de Números",
-    "categoria": "Propiedades del Producto",
-    "dificultad": "Medio",
-    "pregunta": "¿Qué establece la propiedad distributiva de la multiplicación respecto de la suma y la resta?",
+    "unidad": "Unidad 1: Funciones, Límites y Continuidad",
+    "categoria": "Límites en el Infinito y Asíntotas",
+    "dificultad": "Difícil",
+    "pregunta": "¿Cuál es el valor de lim_{x → +∞} (5x^3 - 2x) / (x^2 + 4)?",
     "opciones": [
-      "Que cambiar el orden de los factores no altera el resultado final del producto.",
-      "Que multiplicar un número por una suma es igual a multiplicar ese número por cada sumando y luego sumar los resultados.",
-      "Que al agrupar los factores de distintas maneras el producto se mantiene constante.",
-      "Que cualquier número multiplicado por cero da como resultado cero."
+      "+∞",
+      "5",
+      "0",
+      "-∞"
     ],
-    "correcta": 1,
-    "respuesta_resumida": "Establece que multiplicar un número por una suma o resta es lo mismo que multiplicar ese número por cada parte por separado.",
+    "correcta": 0,
+    "respuesta_resumida": "El grado del numerador (3) es mayor que el del denominador (2), y el cociente de coeficientes principales es +5 / +1 > 0, por lo que el límite es +∞.",
     "respuesta_ampliada": {
-      "teoria": "Nos permite quitar los paréntesis multiplicando el factor de afuera por cada uno de los números que están adentro, manteniendo el signo de suma o resta.",
-      "ejemplo": "5 * (20 + 4) = 5 * 20 + 5 * 4 = 100 + 20 = 120."      
+      "teoria": "Dividiendo numerador y denominador por x^2 se obtiene lim_{x → +∞} (5x - 2/x) / (1 + 4/x^2) = +∞.",
+      "ejemplo": "Si x → -∞, 5x → -∞ y el denominador tiende a 1, por lo que el límite en -∞ sería -∞."
     }
   }
 ]

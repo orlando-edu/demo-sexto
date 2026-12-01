@@ -1,59 +1,59 @@
 [
   {
     "id": 1,
-    "unidad": "Unidad 1: Introducción a la Química y la Materia",
-    "categoria": "Concepto de Química y Materia",
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
     "dificultad": "Fácil",
-    "pregunta": "¿Qué propiedad fundamental define a todo aquello que se considera materia en el universo?",
+    "pregunta": "¿Cuál es la unidad de carga eléctrica en el Sistema Internacional (SI)?",
     "opciones": [
-      "Poseer masa y ocupar un lugar en el espacio.",
-      "Emitir radiación electromagnética de forma continua.",
-      "Carecer por completo de inercia y volumen propio.",
-      "Encontrarse exclusivamente en estado sólido cristalino."
+      "Amperio ($\\text{A}$)",
+      "Coulomb ($\\text{C}$)",
+      "Voltio ($\\text{V}$)",
+      "Faradio ($\\text{F}$)"
     ],
-    "correcta": 0,
-    "respuesta_resumida": "Poseer masa y ocupar un lugar en el espacio.",
+    "correcta": 1,
+    "respuesta_resumida": "Coulomb ($\\text{C}$)",
     "respuesta_ampliada": {
-      "teoria": "En física y química, la materia se define como todo componente del universo que tiene masa (cantidad de sustancia) y volumen (extensión espacial), siendo perceptible directa o indirectamente por nuestros sentidos o instrumentos.",
-      "ejemplo": "El agua de un vaso, el aire dentro de un neumático y una roca son ejemplos de materia; en cambio, la luz, el calor o las ondas de radio son formas de energía."
+      "teoria": "En el Sistema Internacional de Unidades (SI), la cantidad de carga eléctrica se mide en coulombs ($\\text{C}$), definida como la carga transportada por una corriente constante de $1\\text{ A}$ en $1\\text{ s}$.",
+      "ejemplo": "Un electrón posee una carga elemental negativa de $-1,60 \\times 10^{-19}\\text{ C}$."
     }
   },
    {
     "id": 2,
-    "unidad": "Unidad 1: Introducción a la Química y la Materia",
-    "categoria": "Fenómenos Físicos y Químicos",
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
     "dificultad": "Medio",
-    "pregunta": "¿Por qué la electrólisis del agua para descomponerla en hidrógeno y oxígeno es un fenómeno químico?",
+    "pregunta": "¿Cuántos electrones en exceso posee un cuerpo aislado cuya carga neta es $q = -8,0 \\times 10^{-16}\\text{ C}$ (tomando $e = 1,6 \\times 10^{-19}\\text{ C}$)?",
     "opciones": [
-      "Porque solo cambia el estado físico de agregación sin alterar las moléculas.",
-      "Porque utiliza corriente eléctrica para romper enlaces covalentes y generar sustancias nuevas.",
-      "Porque congela el agua instantáneamente formando bloques de hielo.",
-      "Porque no hay intercambio energético involucrado."
+      "$500$ electrones",
+      "$5,0 \\times 10^{3}$ electrones",
+      "$2,0 \\times 10^{3}$ electrones",
+      "$5,0 \\times 10^{4}$ electrones"
     ],
     "correcta": 1,
-    "respuesta_resumida": "Porque utiliza corriente eléctrica para romper enlaces covalentes y generar sustancias nuevas.",
+    "respuesta_resumida": "$5,0 \\times 10^{3}$ electrones",
     "respuesta_ampliada": {
-      "teoria": "La electrólisis rompe los enlaces químicos del compuesto agua ($H_2O$) mediante energía eléctrica, separándola en sus elementos constitutivos simples ($H_2$ y $O_2$).",
-      "ejemplo": "Los gases obtenidos poseen propiedades químicas y físicas completamente diferentes a las del agua líquida original."
+      "teoria": "Por la cuantización de la carga, $q = n \\cdot (-e)$, donde $n$ es el número entero de electrones en exceso: $n = \\frac{|q|}{e}$.",
+      "ejemplo": "Dividiendo $|q|$ entre $e$: $n = \\frac{8,0 \\times 10^{-16}\\text{ C}}{1,6 \\times 10^{-19}\\text{ C}} = 5,0 \\times 10^{3}$ electrones."
     }
   },
    {
-    "id": 200,
-    "unidad": "Unidad 3: Sustancias Puras y Soluciones",
-    "categoria": "Sustancias Puras y Compuestos",
+    "id": 3,
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Ley de Coulomb",
     "dificultad": "Difícil",
-    "pregunta": "¿Cómo se denomina al fenómeno mediante el cual un compuesto sólido iónico absorbe humedad del aire ambiental hasta disolverse en el agua absorbida formando una solución líquida?",
+    "pregunta": "Sobre el eje $x$ se ubican $q_1 = +4,0\\ \\mu\\text{C}$ en $x = 0$ y $q_2 = +1,0\\ \\mu\\text{C}$ en $x = 3,0\\text{ m}$. ¿En qué posición $x$ entre ambas cargas la fuerza electrostática neta sobre una tercera carga $q_3$ es cero?",
     "opciones": [
-      "Delicuescencia.",
-      "Eflorescencia.",
-      "Alotropía.",
-      "Sublimación inversa."
+      "$x = 1,0\\text{ m}$",
+      "$x = 1,5\\text{ m}$",
+      "$x = 2,0\\text{ m}$",
+      "$x = 2,5\\text{ m}$"
     ],
-    "correcta": 0,
-    "respuesta_resumida": "Delicuescencia.",
+    "correcta": 2,
+    "respuesta_resumida": "$x = 2,0\\text{ m}$",
     "respuesta_ampliada": {
-      "teoria": "Las sustancias delicuescentes tienen una afinidad tan elevada por el vapor de agua atmosférico que forman una solución saturada cuya presión de vapor es menor que la presión parcial del vapor de agua en el aire, absorbiendo humedad continuamente.",
-      "ejemplo": "El cloruro de calcio ($CaCl_2$) y el hidróxido de sodio ($NaOH$) en lentejas son sustancias altamente delicuescentes que deben guardarse en frascos herméticos."   
+      "teoria": "Para que las fuerzas opuestas de $q_1$ y $q_2$ sobre $q_3$ se equilibren, sus módulos deben igualarse: $k_e \\frac{|q_1 q_3|}{x^2} = k_e \\frac{|q_2 q_3|}{(L - x)^2}$, lo que implica $\\frac{\\sqrt{|q_1|}}{x} = \\frac{\\sqrt{|q_2|}}{L - x}$.",
+      "ejemplo": "Con $q_1 = 4,0\\ \\mu\\text{C}$, $q_2 = 1,0\\ \\mu\\text{C}$ y $L = 3,0\\text{ m}$: $\\frac{2}{x} = \\frac{1}{3,0 - x} \\Rightarrow 6,0 - 2x = x \\Rightarrow x = 2,0\\text{ m}$."
     }
   }
 ]

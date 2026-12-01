@@ -1,59 +1,59 @@
 [
   {
     "id": 1,
-    "unidad": "Unidad 1: Magnitudes Físicas y Sistema Internacional",
-    "categoria": "Concepto de Magnitud Físicas",
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
     "dificultad": "Fácil",
-    "pregunta": "¿Qué es una magnitud física en las ciencias naturales?",
+    "pregunta": "¿Cuál es la unidad de carga eléctrica en el Sistema Internacional (SI)?",
     "opciones": [
-      "Toda propiedad de un cuerpo o sistema que se puede medir cuantitativamente.",
-      "El valor numérico absoluto asignado a una cualidad estética.",
-      "Una propiedad puramente cualitativa como el sabor o la belleza.",
-      "El instrumento utilizado para tomar mediciones en el laboratorio."
+      "Amperio ($\\text{A}$)",
+      "Coulomb ($\\text{C}$)",
+      "Voltio ($\\text{V}$)",
+      "Faradio ($\\text{F}$)"
     ],
-    "correcta": 0,
-    "respuesta_resumida": "Es toda propiedad que se puede medir cuantitativamente.",
+    "correcta": 1,
+    "respuesta_resumida": "Coulomb ($\\text{C}$)",
     "respuesta_ampliada": {
-      "teoria": "Las magnitudes físicas son cualidades o propiedades de los sistemas materiales que pueden ser expresadas mediante un número y una unidad de medida.",
-      "ejemplo": "La masa (kg), la longitud (m) y la temperatura (K) son magnitudes físicas."
+      "teoria": "En el Sistema Internacional de Unidades (SI), la cantidad de carga eléctrica se mide en coulombs ($\\text{C}$), definida como la carga transportada por una corriente constante de $1\\text{ A}$ en $1\\text{ s}$.",
+      "ejemplo": "Un electrón posee una carga elemental negativa de $-1,60 \\times 10^{-19}\\text{ C}$."
     }
   },
  {
     "id": 2,
-    "unidad": "Unidad 1: Magnitudes Físicas y Sistema Internacional",
-    "categoria": "Magnitudes Escalares y Vectoriales",
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Carga Eléctrica y Electrización",
     "dificultad": "Medio",
-    "pregunta": "¿Qué diferencia a una magnitud vectorial de una magnitud escalar?",
+    "pregunta": "¿Cuántos electrones en exceso posee un cuerpo aislado cuya carga neta es $q = -8,0 \\times 10^{-16}\\text{ C}$ (tomando $e = 1,6 \\times 10^{-19}\\text{ C}$)?",
     "opciones": [
-      "Además de módulo y unidad, requiere dirección y sentido para quedar completamente definida.",
-      "Solo requiere un valor numérico positivo sin necesidad de unidad de medida.",
-      "Se puede medir únicamente utilizando instrumentos graduados de laboratorio.",
-      "Es siempre constante en cualquier sistema de referencia que se utilice."
+      "$500$ electrones",
+      "$5,0 \\times 10^{3}$ electrones",
+      "$2,0 \\times 10^{3}$ electrones",
+      "$5,0 \\times 10^{4}$ electrones"
     ],
-    "correcta": 0,
-    "respuesta_resumida": "Requiere módulo, unidad, dirección y sentido.",
+    "correcta": 1,
+    "respuesta_resumida": "$5,0 \\times 10^{3}$ electrones",
     "respuesta_ampliada": {
-      "teoria": "Las magnitudes escalares quedan definidas por un número y su unidad (ej. masa, tiempo). Las vectoriales necesitan indicar hacia dónde actúan (ej. fuerza, velocidad).",
-      "ejemplo": "Decir 'aplicar 10 N hacia el norte' es una magnitud vectorial."
+      "teoria": "Por la cuantización de la carga, $q = n \\cdot (-e)$, donde $n$ es el número entero de electrones en exceso: $n = \\frac{|q|}{e}$.",
+      "ejemplo": "Dividiendo $|q|$ entre $e$: $n = \\frac{8,0 \\times 10^{-16}\\text{ C}}{1,6 \\times 10^{-19}\\text{ C}} = 5,0 \\times 10^{3}$ electrones."
     }
   },
- {
+  {
     "id": 3,
-    "unidad": "Unidad 5: Estática y Dinámica de Fluidos",
-    "categoria": "Principio de Bernoulli",
+    "unidad": "Unidad 1 (6º Año): Electrostática — Carga, Ley de Coulomb, Campo y Potencial Eléctrico",
+    "categoria": "Ley de Coulomb",
     "dificultad": "Difícil",
-    "pregunta": "¿Qué expresa el Principio de Bernoulli en la dinámica de fluidos ideales?",
+    "pregunta": "Sobre el eje $x$ se ubican $q_1 = +4,0\\ \\mu\\text{C}$ en $x = 0$ y $q_2 = +1,0\\ \\mu\\text{C}$ en $x = 3,0\\text{ m}$. ¿En qué posición $x$ entre ambas cargas la fuerza electrostática neta sobre una tercera carga $q_3$ es cero?",
     "opciones": [
-      "Que en un fluido en régimen estacionario, las zonas de mayor velocidad del fluido corresponden a menores presiones estáticas.",
-      "Que la presión es siempre idéntica en cualquier punto de una tubería horizontal.",
-      "Que la densidad de un líquido varía directamente con la temperatura externa.",
-      "Que el empuje hidrostático depende de la forma del recipiente."
+      "$x = 1,0\\text{ m}$",
+      "$x = 1,5\\text{ m}$",
+      "$x = 2,0\\text{ m}$",
+      "$x = 2,5\\text{ m}$"
     ],
-    "correcta": 0,
-    "respuesta_resumida": "A mayor velocidad del fluido, menor presión estática.",
+    "correcta": 2,
+    "respuesta_resumida": "$x = 2,0\\text{ m}$",
     "respuesta_ampliada": {
-      "teoria": "Es una consecuencia de la conservación de la energía aplicada a los fluidos (P + 1/2*ρ*v² + ρ*g*h = constante).",
-      "ejemplo": "Explica la sustentación de las alas de los aviones y el funcionamiento de un atomizador de perfume."   
+      "teoria": "Para que las fuerzas opuestas de $q_1$ y $q_2$ sobre $q_3$ se equilibren, sus módulos deben igualarse: $k_e \\frac{|q_1 q_3|}{x^2} = k_e \\frac{|q_2 q_3|}{(L - x)^2}$, lo que implica $\\frac{\\sqrt{|q_1|}}{x} = \\frac{\\sqrt{|q_2|}}{L - x}$.",
+      "ejemplo": "Con $q_1 = 4,0\\ \\mu\\text{C}$, $q_2 = 1,0\\ \\mu\\text{C}$ y $L = 3,0\\text{ m}$: $\\frac{2}{x} = \\frac{1}{3,0 - x} \\Rightarrow 6,0 - 2x = x \\Rightarrow x = 2,0\\text{ m}$."
     }
   }
 ]
